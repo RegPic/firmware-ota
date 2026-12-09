@@ -1,2 +1,2 @@
 v=4.1.34
-f=/uci_4_1_34_ism_rev03.pkg
+f=/uci_update.pkg.pkg
